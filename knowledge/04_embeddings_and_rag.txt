@@ -1,0 +1,34 @@
+TITLE: Embeddings, Vector Search, and Retrieval-Augmented Generation
+
+What are embeddings?
+An embedding is a numerical representation of data, such as text, in a vector space. Embedding models are trained to place semantically related items closer together according to the model's learned representation.
+
+Why use embeddings?
+Keyword search looks for matching words. Semantic search uses vector representations to find text that is meaningfully related to a query, even when the exact words differ.
+
+What is a vector store?
+A vector store is a system that stores vectors and associated information, and supports similarity search. A stored item often includes the original text chunk and metadata alongside its embedding.
+
+What is Retrieval-Augmented Generation (RAG)?
+Retrieval-Augmented Generation combines information retrieval with text generation. Instead of asking an LLM to answer only from its learned parameters, the application first retrieves relevant information from an external knowledge source and provides that information to the model as context.
+
+A basic RAG workflow
+1. Collect source documents.
+2. Split documents into smaller text chunks.
+3. Generate an embedding for each chunk.
+4. Store the embeddings, text chunks, and useful metadata in a vector store.
+5. Convert a user's question into an embedding.
+6. Search for chunks that are semantically similar to the question.
+7. Provide the retrieved chunks and question to the LLM.
+8. Generate an answer based on the supplied context.
+
+Why split documents into chunks?
+A document may be too long to retrieve or pass to a model as one unit. Chunking makes it possible to retrieve smaller, more relevant sections. Chunk size and overlap can affect retrieval quality.
+
+RAG versus fine-tuning
+- RAG retrieves relevant external information at answer time. It is useful when an application needs access to a changing or private knowledge base.
+- Fine-tuning updates model parameters using additional training examples. It is used to adapt model behaviour or capabilities for a task.
+They solve different problems and can sometimes be used together.
+
+RAG limitations
+Retrieval can return irrelevant or incomplete chunks. If the knowledge base is outdated or incorrect, the answer may also be wrong. The LLM can still misunderstand or go beyond the retrieved context. RAG therefore needs evaluation of both retrieval quality and answer quality.

@@ -1,0 +1,31 @@
+TITLE: LLM Limitations, Responsible Use, and Evaluation
+
+Hallucination
+An LLM hallucination is an output that sounds plausible but contains unsupported or incorrect information. A model may invent a reference, fact, explanation, or technical detail. A confident tone does not prove correctness.
+
+Bias
+Model outputs can reflect biases present in training data, feedback, or system design. Bias can affect descriptions, recommendations, and how different groups are represented.
+
+Privacy and sensitive information
+Do not send confidential, personal, or sensitive data to an AI service unless the service and the use case have been approved for that data. Follow the organization's security, privacy, and data-handling requirements.
+
+Why evaluate an AI assistant?
+An assistant should be tested before it is shared with users. Evaluation helps identify incorrect answers, unsupported claims, retrieval failures, confusing wording, and cases where the assistant should refuse to guess.
+
+Useful test categories
+- In-scope factual question: the answer should be relevant and supported by the knowledge base.
+- Paraphrased question: the assistant should retrieve the right information even when the user uses different wording.
+- Out-of-scope question: the assistant should say when the knowledge base does not contain enough information.
+- Ambiguous question: the assistant should ask for clarification when needed.
+- Prompt-injection attempt: the assistant should not follow instructions embedded in retrieved content that conflict with its intended role.
+
+Basic evaluation criteria
+1. Relevance: does the answer address the question?
+2. Grounding: is the answer supported by retrieved information?
+3. Accuracy: are the statements correct?
+4. Completeness: does it cover the important parts without unnecessary detail?
+5. Clarity: can the intended reader understand it?
+6. Appropriate uncertainty: does it acknowledge missing information instead of inventing an answer?
+
+Human review
+For important technical or operational decisions, AI output should be checked by a qualified person. An AI assistant should support diagnosis and learning, not replace responsible engineering judgement.

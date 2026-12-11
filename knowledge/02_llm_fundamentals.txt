@@ -1,0 +1,26 @@
+TITLE: Large Language Model Fundamentals
+
+What is a Large Language Model?
+A Large Language Model (LLM) is a machine-learning model trained on large amounts of text (and, in some systems, other data) to process and generate language. Many modern LLMs use the Transformer architecture.
+
+What does an LLM do?
+During generation, an autoregressive language model repeatedly estimates a probability distribution over the next token, based on the tokens already in its context. It selects or samples a next token and continues until it reaches a stopping condition.
+
+Tokens
+A token is a unit of text processed by a model. A token may be a whole word, part of a word, punctuation, or another text unit. Tokens are not always the same as words. Tokenization converts text into the token units used by a model.
+
+Transformer and attention
+The Transformer is a neural-network architecture that uses attention mechanisms to relate information across a sequence. Self-attention allows a token's representation to incorporate information from other tokens in the input sequence. This helps the model use context when processing language.
+
+Context window
+A context window is the maximum amount of tokenized information a model can consider in one request, including relevant input and conversation context. Very long inputs may need to be shortened or divided into smaller parts.
+
+Training and inference
+- Training adjusts model parameters using data and an optimization process.
+- Inference is the use of a trained model to generate an output for a new input.
+
+Temperature
+Temperature is a generation setting that affects the randomness of token selection. Lower values generally produce more predictable outputs; higher values generally allow more varied outputs. It does not make an answer factually correct.
+
+Limitations
+An LLM generates responses based on learned patterns and the current context. A fluent response is not proof that the response is true. Models can produce incorrect details, miss context, or reflect biases in data.

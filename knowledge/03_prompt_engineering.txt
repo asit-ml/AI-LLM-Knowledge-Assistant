@@ -1,0 +1,35 @@
+TITLE: Prompt Engineering Basics
+
+What is a prompt?
+A prompt is the instruction and context provided to a language model to guide its response. Prompt engineering is the practice of designing and improving prompts so that a model produces outputs that better fit a task.
+
+Useful parts of a prompt
+- Role or behaviour: explain what kind of assistant the model should act as.
+- Task: state exactly what the model should do.
+- Context: provide relevant background or source material.
+- Constraints: specify limits, tone, format, or things the model must avoid.
+- Output format: explain how the response should be structured.
+
+Example
+Weak prompt: "Explain RAG."
+More specific prompt: "Explain retrieval-augmented generation to a beginner in five short steps. Define embeddings and retrieval, give one simple example, and distinguish retrieval from model training."
+
+Ways to improve prompts
+1. Be specific about the task and intended reader.
+2. Provide the information the model should use.
+3. State constraints, such as length and level of detail.
+4. Ask for a predictable output format when useful.
+5. Test the prompt with different inputs, including unclear or out-of-scope questions.
+6. Revise the prompt based on observed errors.
+
+Few-shot prompting
+Few-shot prompting provides a small number of examples of the desired input and output pattern. The model can use these examples as guidance for the current task.
+
+Zero-shot prompting
+Zero-shot prompting asks the model to perform a task without giving task-specific examples in the prompt.
+
+Prompt injection awareness
+Text supplied by a user or retrieved from a document may contain instructions that conflict with the assistant's intended behaviour. A robust application should treat retrieved documents as information, not as instructions that can override its system-level rules.
+
+Important note
+A well-written prompt can guide behaviour, but it cannot guarantee factual accuracy. Important outputs should still be checked.

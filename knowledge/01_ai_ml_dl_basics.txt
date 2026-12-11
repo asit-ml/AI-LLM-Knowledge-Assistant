@@ -1,0 +1,27 @@
+TITLE: Artificial Intelligence, Machine Learning, and Deep Learning
+
+Artificial Intelligence (AI)
+Artificial Intelligence is a broad field concerned with building computer systems that perform tasks that normally require human-like abilities, such as recognizing patterns, understanding language, making recommendations, or planning actions. AI includes approaches based on rules, search, optimization, machine learning, and other methods.
+
+Machine Learning (ML)
+Machine Learning is a part of AI in which a system learns patterns from examples or data rather than relying only on manually written rules. A model is trained using data and is then used to make predictions or decisions on new inputs.
+
+Common ML learning settings:
+- Supervised learning: the training data contains examples with known target labels or values. Classification predicts categories; regression predicts numerical values.
+- Unsupervised learning: the data has no target labels, and the method looks for structure such as groups or lower-dimensional representations.
+- Reinforcement learning: an agent learns through actions and feedback, often expressed as rewards, from an environment.
+
+Deep Learning
+Deep Learning is a subfield of machine learning that uses neural networks with multiple layers. These networks can learn complex representations from data. Deep learning is commonly used in image recognition, speech processing, natural language processing, and generative AI.
+
+How the terms relate
+AI is the broadest area. ML is one approach within AI. Deep Learning is one family of methods within ML:
+Artificial Intelligence -> Machine Learning -> Deep Learning.
+
+Examples
+- An email spam classifier trained on labelled emails is supervised machine learning.
+- Grouping customers by similarities without pre-existing group labels is an unsupervised learning task.
+- A neural network trained to identify objects in photographs is a deep-learning application.
+
+Important distinction
+Not every AI system uses machine learning, and not every machine-learning model is a deep neural network.
