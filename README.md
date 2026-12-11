@@ -41,7 +41,7 @@ The Google API key is not included in this repository. Configure your own creden
 ## Repository structure
 
 ```text
-.
+AI-LLM-Knowledge-Assistant/
 ├── README.md
 ├── .gitignore
 ├── knowledge/
