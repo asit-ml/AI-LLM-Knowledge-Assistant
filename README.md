@@ -43,9 +43,6 @@ The Google API key is not included in this repository. Configure your own creden
 ```text
 .
 ├── README.md
-├── system_prompt.txt
-├── SUBMISSION_CHECKLIST.md
-├── DEMO_SCRIPT.md
 ├── .gitignore
 ├── knowledge/
 │   ├── 01_ai_ml_dl_basics.txt
@@ -56,6 +53,9 @@ The Google API key is not included in this repository. Configure your own creden
 ├── langflow/
 │   └── workflow.json
 └── screenshots/
+    ├── 01_full_langflow_workflow.png
+    ├── 02_custom_prompt_template.png
+    ├── 03_playground_test_evidence.png
 ```
 
 ## How to import and run
