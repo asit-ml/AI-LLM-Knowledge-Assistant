@@ -143,3 +143,27 @@ This is a functional grounding check for the tested query, not a comprehensive r
 - Do not commit Google API keys, credentials, tokens or local database files.
 - Configure credentials inside Langflow on the machine where the workflow is run.
 - The exported workflow's Agent API-key field was empty when inspected. The export did not contain a Google API key.
+
+## Streamlit Web Demo
+
+This project includes a browser-based chat interface built using Streamlit.
+
+It uses the five knowledge documents and Gemini models to answer questions about AI, ML, LLMs and RAG.
+
+The Streamlit application is a companion RAG implementation. The original Langflow workflow is available in `langflow/workflow.json`.
+
+### Run locally
+
+1. Install dependencies:
+   `pip install -r requirements.txt`
+
+2. Configure your `GEMINI_API_KEY`.
+
+3. Start the application:
+   `streamlit run app.py`
+
+### Deployment
+
+The application can be deployed using Streamlit Community Cloud. Add your Gemini API key under the application's Secrets settings.
+
+Never upload API keys to GitHub.
