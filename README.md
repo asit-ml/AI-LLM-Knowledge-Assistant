@@ -43,6 +43,8 @@ The Google API key is not included in this repository. Configure your own creden
 ```text
 AI-LLM-Knowledge-Assistant/
 ├── README.md
+├── app.py
+├── requirements.txt
 ├── .gitignore
 ├── knowledge/
 │   ├── 01_ai_ml_dl_basics.txt
@@ -143,6 +145,8 @@ This is a functional grounding check for the tested query, not a comprehensive r
 - Do not commit Google API keys, credentials, tokens or local database files.
 - Configure credentials inside Langflow on the machine where the workflow is run.
 - The exported workflow's Agent API-key field was empty when inspected. The export did not contain a Google API key.
+
+-----
 
 ## Streamlit Web Demo
 
