@@ -55,7 +55,7 @@ AI-LLM-Knowledge-Assistant/
 └── screenshots/
     ├── 01_full_langflow_workflow.png
     ├── 02_custom_prompt_template.png
-    ├── 03_playground_test_evidence.png
+    └── 03_playground_test_evidence.png
 ```
 
 ## How to import and run
